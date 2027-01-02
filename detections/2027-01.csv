@@ -1,0 +1,43 @@
+sensor,latitude,longitude,acq_date,acq_time,acq_utc,local_date,confidence,frp,daynight,province,district,category
+N21,2.77698,125.40639,2026-12-31,1658,2026-12-31 16:58:00+00:00,2027-01-01,n,1.24,N,Sulawesi Utara,Siau Tagulandang Biaro,volcano
+N21,-3.90386,122.41886,2026-12-31,1700,2026-12-31 17:00:00+00:00,2027-01-01,n,1.29,N,Sulawesi Tenggara,Konawe,static_suspect
+N21,-2.87572,122.1629,2026-12-31,1700,2026-12-31 17:00:00+00:00,2027-01-01,n,2.6,N,Sulawesi Tengah,Morowali,static_suspect
+N21,-1.38255,122.48089,2026-12-31,1700,2026-12-31 17:00:00+00:00,2027-01-01,n,2.67,N,Sulawesi Tengah,Banggai,static_suspect
+N20,-3.90297,122.41836,2026-12-31,1758,2026-12-31 17:58:00+00:00,2027-01-01,n,1.45,N,Sulawesi Tenggara,Konawe,static_suspect
+N20,-3.90245,122.41486,2026-12-31,1758,2026-12-31 17:58:00+00:00,2027-01-01,n,1.0,N,Sulawesi Tenggara,Konawe,static_suspect
+N20,-3.90194,122.41133,2026-12-31,1758,2026-12-31 17:58:00+00:00,2027-01-01,n,1.0,N,Sulawesi Tenggara,Konawe,static_suspect
+N20,-3.87262,122.40129,2026-12-31,1758,2026-12-31 17:58:00+00:00,2027-01-01,n,2.05,N,Sulawesi Tenggara,Konawe,static_suspect
+N20,-3.87212,122.39778,2026-12-31,1758,2026-12-31 17:58:00+00:00,2027-01-01,n,2.1,N,Sulawesi Tenggara,Konawe,static_suspect
+N20,-3.8711,122.39075,2026-12-31,1758,2026-12-31 17:58:00+00:00,2027-01-01,n,1.38,N,Sulawesi Tenggara,Konawe,static_suspect
+N20,-1.89379,115.86388,2026-12-31,1758,2026-12-31 17:58:00+00:00,2027-01-01,n,2.32,N,Kalimantan Timur,Paser,static_suspect
+N20,-1.8932,115.86002,2026-12-31,1758,2026-12-31 17:58:00+00:00,2027-01-01,n,0.51,N,Kalimantan Timur,Paser,static_suspect
+N20,-1.89031,115.8644,2026-12-31,1758,2026-12-31 17:58:00+00:00,2027-01-01,n,2.32,N,Kalimantan Timur,Paser,static_suspect
+N20,-1.51645,114.39402,2026-12-31,1758,2026-12-31 17:58:00+00:00,2027-01-01,n,0.83,N,Kalimantan Tengah,Kapuas,static_suspect
+N20,-2.83288,122.16934,2027-01-01,0455,2027-01-01 04:55:00+00:00,2027-01-01,n,5.87,D,Sulawesi Tengah,Morowali,static_suspect
+N20,-2.83215,122.17432,2027-01-01,0455,2027-01-01 04:55:00+00:00,2027-01-01,n,5.87,D,Sulawesi Tengah,Morowali,static_suspect
+N20,1.05728,117.13599,2027-01-01,0457,2027-01-01 04:57:00+00:00,2027-01-01,n,5.68,D,Kalimantan Timur,Kutai Timur,other
+N20,4.21998,117.25568,2027-01-01,0457,2027-01-01 04:57:00+00:00,2027-01-01,n,2.27,D,Kalimantan Utara,Nunukan,other
+N21,-2.82967,122.17423,2027-01-01,0540,2027-01-01 05:40:00+00:00,2027-01-01,n,5.48,D,Sulawesi Tengah,Morowali,static_suspect
+N21,-2.82726,122.17483,2027-01-01,0540,2027-01-01 05:40:00+00:00,2027-01-01,n,4.47,D,Sulawesi Tengah,Morowali,static_suspect
+N21,-2.27011,121.76248,2027-01-01,1639,2027-01-01 16:39:00+00:00,2027-01-02,n,2.08,N,Sulawesi Tengah,Morowali,static_suspect
+N21,-2.26982,121.76178,2027-01-01,1639,2027-01-01 16:39:00+00:00,2027-01-02,n,3.19,N,Sulawesi Tengah,Morowali,static_suspect
+N21,-1.25131,122.59113,2027-01-01,1639,2027-01-01 16:39:00+00:00,2027-01-02,n,4.94,N,Sulawesi Tengah,Banggai,static_suspect
+N21,-2.58022,121.38761,2027-01-01,1641,2027-01-01 16:41:00+00:00,2027-01-02,n,7.79,N,Sulawesi Selatan,Luwu Timur,static_suspect
+N21,-2.57971,121.38451,2027-01-01,1641,2027-01-01 16:41:00+00:00,2027-01-02,n,7.79,N,Sulawesi Selatan,Luwu Timur,static_suspect
+N21,-2.57919,121.38137,2027-01-01,1641,2027-01-01 16:41:00+00:00,2027-01-02,n,10.94,N,Sulawesi Selatan,Luwu Timur,static_suspect
+N21,-2.57867,121.3782,2027-01-01,1641,2027-01-01 16:41:00+00:00,2027-01-02,n,10.94,N,Sulawesi Selatan,Luwu Timur,static_suspect
+N21,-2.57544,121.39185,2027-01-01,1641,2027-01-01 16:41:00+00:00,2027-01-02,n,2.38,N,Sulawesi Selatan,Luwu Timur,static_suspect
+N21,-2.57493,121.38876,2027-01-01,1641,2027-01-01 16:41:00+00:00,2027-01-02,n,7.79,N,Sulawesi Selatan,Luwu Timur,static_suspect
+N21,-2.57441,121.38562,2027-01-01,1641,2027-01-01 16:41:00+00:00,2027-01-02,n,7.79,N,Sulawesi Selatan,Luwu Timur,static_suspect
+N21,-2.57388,121.38239,2027-01-01,1641,2027-01-01 16:41:00+00:00,2027-01-02,h,10.94,N,Sulawesi Selatan,Luwu Timur,static_suspect
+N21,-2.57335,121.3792,2027-01-01,1641,2027-01-01 16:41:00+00:00,2027-01-02,n,10.94,N,Sulawesi Selatan,Luwu Timur,static_suspect
+N21,-2.57282,121.37601,2027-01-01,1641,2027-01-01 16:41:00+00:00,2027-01-02,n,3.1,N,Sulawesi Selatan,Luwu Timur,static_suspect
+N20,-1.89487,115.86538,2027-01-01,1738,2027-01-01 17:38:00+00:00,2027-01-02,n,1.76,N,Kalimantan Timur,Paser,static_suspect
+N20,-1.89139,115.86592,2027-01-01,1738,2027-01-01 17:38:00+00:00,2027-01-02,n,1.76,N,Kalimantan Timur,Paser,static_suspect
+N20,-1.8908,115.86211,2027-01-01,1738,2027-01-01 17:38:00+00:00,2027-01-02,n,2.48,N,Kalimantan Timur,Paser,static_suspect
+N20,-1.11214,116.74889,2027-01-01,1738,2027-01-01 17:38:00+00:00,2027-01-02,n,2.47,N,Kalimantan Timur,Kota Balikpapan,other
+N20,-0.51973,117.06155,2027-01-01,1738,2027-01-01 17:38:00+00:00,2027-01-02,n,1.14,N,Kalimantan Timur,Kota Samarinda,other
+N20,-0.38501,117.04926,2027-01-01,1738,2027-01-01 17:38:00+00:00,2027-01-02,n,0.61,N,Kalimantan Timur,Kutai Kartanegara,static_suspect
+N20,1.4986,117.04416,2027-01-01,1738,2027-01-01 17:38:00+00:00,2027-01-02,n,0.63,N,Kalimantan Timur,Berau,other
+N20,1.49878,117.04373,2027-01-01,1738,2027-01-01 17:38:00+00:00,2027-01-02,n,0.66,N,Kalimantan Timur,Berau,other
+N20,-3.84156,115.258,2027-01-01,1741,2027-01-01 17:41:00+00:00,2027-01-02,n,1.33,N,Kalimantan Selatan,Tanah Laut,static_suspect
